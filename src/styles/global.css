@@ -447,9 +447,15 @@ img {
   align-items: center;
 }
 
-.site-footer__actions md-text-button,
-.site-footer__actions md-filled-tonal-button {
+.site-footer__actions .m3-button {
   flex: 1 1 auto;
+}
+
+.m3-divider {
+  border: none;
+  border-top: 1px solid var(--md-sys-color-outline-variant);
+  margin: 0;
+  width: 100%;
 }
 
 .site-footer__bottom {
@@ -617,8 +623,7 @@ img {
     justify-content: space-between;
   }
 
-  .site-footer__actions md-text-button,
-  .site-footer__actions md-filled-tonal-button {
+  .site-footer__actions .m3-button {
     flex: 0 0 auto;
   }
 }

@@ -9,9 +9,11 @@ export default function Hero() {
     <header className="hero">
       <img
         className="hero__logo"
-        src="/logom.png"
+        src="/logom.webp"
         alt="isotjs logo"
         width={160}
+        height={85}
+        fetchPriority="high"
       />
       <h1 className="hero__name">isotjs</h1>
       <p className="hero__role">{t.role}</p>

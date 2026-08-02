@@ -10,7 +10,7 @@ function Site() {
   const { t, toggle } = useI18n();
 
   return (
-    <div className="page" id="top">
+    <main className="page" id="top">
       <button
         type="button"
         className="lang-toggle"
@@ -24,7 +24,7 @@ function Site() {
       <Stack />
       <Footer />
       <Analytics />
-    </div>
+    </main>
   );
 }
 

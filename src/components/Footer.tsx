@@ -1,7 +1,3 @@
-import "@material/web/button/text-button.js";
-import "@material/web/button/filled-tonal-button.js";
-import "@material/web/divider/divider.js";
-
 import { useI18n } from "../i18n";
 import ArrowUpIcon from "./ArrowUpIcon";
 import GithubIcon from "./GithubIcon";
@@ -19,21 +15,22 @@ export default function Footer() {
             <p className="site-footer__tagline">{t.footerTagline}</p>
           </div>
           <nav className="site-footer__actions" aria-label="Footer links">
-            <md-text-button href="#top">
-              <ArrowUpIcon slot="icon" />
+            <a className="m3-button m3-button--text" href="#top">
+              <ArrowUpIcon />
               {t.backToTop}
-            </md-text-button>
-            <md-filled-tonal-button
+            </a>
+            <a
+              className="m3-button m3-button--tonal"
               href="https://github.com/isotjs"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <GithubIcon slot="icon" />
+              <GithubIcon />
               {t.followOnGitHub}
-            </md-filled-tonal-button>
+            </a>
           </nav>
         </div>
-        <md-divider></md-divider>
+        <hr className="m3-divider" />
         <div className="site-footer__bottom">
           <p className="site-footer__copyright">© {year} isotjs</p>
         </div>
@@ -41,4 +38,3 @@ export default function Footer() {
     </footer>
   );
 }
-// hi sa
