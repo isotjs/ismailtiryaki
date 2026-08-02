@@ -1,0 +1,56 @@
+import { createContext, useContext } from "react";
+
+export type Lang = "en" | "tr";
+
+const translations = {
+  en: {
+    toggleLabel: "TR",
+    toggleAria: "Switch language to Turkish",
+    role: "Developer",
+    githubAria: "GitHub - github.com/isotjs",
+    scrollDownAria: "Scroll down to projects",
+    projectsTitle: "Projects",
+    stackTitle: "Stack",
+    organization: "Organization",
+    viewOnGitHub: "View on GitHub",
+    visit: "Visit the website",
+    footerTagline: "Building thoughtful tools for Android and the web.",
+    backToTop: "Back to top",
+    followOnGitHub: "Follow on GitHub",
+    siteTitle: "isotjs - Developer",
+  },
+  tr: {
+    toggleLabel: "EN",
+    toggleAria: "İngilizceye geç",
+    role: "Geliştirici",
+    githubAria: "GitHub - github.com/isotjs",
+    scrollDownAria: "Projelere in",
+    projectsTitle: "Projeler",
+    stackTitle: "Teknolojiler",
+    organization: "Organizasyon",
+    viewOnGitHub: "GitHub'da Görüntüle",
+    visit: "Web sitesini ziyaret et",
+    footerTagline: "Android ve web için özenli araçlar geliştiriyorum.",
+    backToTop: "Başa dön",
+    followOnGitHub: "GitHub'da takip et",
+    siteTitle: "isotjs - Geliştirici",
+  },
+} as const;
+
+export type T = (typeof translations)[Lang];
+
+export type I18nValue = {
+  lang: Lang;
+  t: T;
+  toggle: () => void;
+};
+
+export const translationsMap = translations;
+
+export const I18nContext = createContext<I18nValue | null>(null);
+
+export function useI18n() {
+  const ctx = useContext(I18nContext);
+  if (!ctx) throw new Error("useI18n must be used within I18nProvider");
+  return ctx;
+}

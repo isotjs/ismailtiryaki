@@ -1,0 +1,36 @@
+import { useI18n } from "../i18n";
+import ArrowDownIcon from "./ArrowDownIcon";
+import GithubIcon from "./GithubIcon";
+
+export default function Hero() {
+  const { t } = useI18n();
+
+  return (
+    <header className="hero">
+      <img
+        className="hero__logo"
+        src="/logom.png"
+        alt="isotjs logo"
+        width={160}
+      />
+      <h1 className="hero__name">isotjs</h1>
+      <p className="hero__role">{t.role}</p>
+      <a
+        className="m3-icon-button m3-icon-button--tonal"
+        href="https://github.com/isotjs"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label={t.githubAria}
+      >
+        <GithubIcon />
+      </a>
+      <a
+        className="m3-icon-button m3-icon-button--tonal hero__scroll-indicator"
+        href="#projects"
+        aria-label={t.scrollDownAria}
+      >
+        <ArrowDownIcon />
+      </a>
+    </header>
+  );
+}

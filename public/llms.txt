@@ -1,0 +1,25 @@
+# isotjs - Software Developer
+
+> Building thoughtful, open-source tools for Android and the web.
+
+## About
+isotjs is a software developer creating privacy-friendly, local-first Android applications, browser extensions, and web tools. Key technologies include Kotlin, Jetpack Compose, Kotlin Multiplatform, TypeScript, React, and Flutter.
+
+## Projects
+- [Todosian](https://github.com/isotjs/todosian-app): A minimalist, local-first Android todo app seamlessly integrated with Obsidian. Available on F-Droid.
+- [No More Reels](https://github.com/isotjs/no-more-reels): A Firefox web extension designed to break free from endless short-video feeds. Available on Firefox Add-ons.
+- [Metrolist](https://github.com/MetrolistGroup): Active developer on the rewrite of Metrolist, an open-source YouTube Music client for Android.
+- [Rama](https://github.com/rama-io): Focused, lightweight Android apps built for speed and simplicity without bloat or tracking.
+
+## Technical Skills
+- **Languages**: Kotlin, TypeScript, JavaScript, Java, Dart
+- **Mobile Development**: Android, Jetpack Compose, Kotlin Multiplatform (KMP), Flutter, Gradle
+- **Web & Backend**: React, Next.js, Node.js, Express, PostgreSQL, ESLint, Nginx
+- **Tools & Platforms**: Git, Linux, Android Studio
+
+## Links & Profiles
+- GitHub: https://github.com/isotjs
+- Todosian on F-Droid: https://f-droid.org/packages/com.isotjs.todosian
+- No More Reels on Firefox Add-ons: https://addons.mozilla.org/en-GB/firefox/addon/no-more-reels/
+- Metrolist Website: https://metrolist.cc
+- Rama Organization: https://rama-io.github.io
