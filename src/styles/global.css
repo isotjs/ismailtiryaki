@@ -213,6 +213,12 @@ img {
   margin: 4px 0 16px;
 }
 
+.hero__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 .hero__scroll-indicator {
   position: absolute;
   left: 50%;
