@@ -4,6 +4,7 @@ import Projects from "./components/Projects";
 import Stack from "./components/Stack";
 import { I18nProvider } from "./i18n-provider";
 import { useI18n } from "./i18n";
+import { Analytics } from "@vercel/analytics/react";
 
 function Site() {
   const { t, toggle } = useI18n();
@@ -22,6 +23,7 @@ function Site() {
       <Projects />
       <Stack />
       <Footer />
+      <Analytics />
     </div>
   );
 }
