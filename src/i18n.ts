@@ -19,6 +19,10 @@ const translations = {
     backToTop: "Back to top",
     followOnGitHub: "Follow on GitHub",
     siteTitle: "isotjs - Developer",
+    notFoundCode: "404",
+    notFoundTitle: "Page not found",
+    notFoundDescription: "The page you are looking for doesn't exist or has been moved.",
+    backToHome: "Back to home",
   },
   tr: {
     toggleLabel: "EN",
@@ -36,6 +40,10 @@ const translations = {
     backToTop: "Başa dön",
     followOnGitHub: "GitHub'da takip et",
     siteTitle: "isotjs - Geliştirici",
+    notFoundCode: "404",
+    notFoundTitle: "Sayfa bulunamadı",
+    notFoundDescription: "Aradığınız sayfa mevcut değil veya taşınmış olabilir.",
+    backToHome: "Ana sayfaya dön",
   },
 } as const;
 
