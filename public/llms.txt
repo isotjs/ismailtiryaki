@@ -12,7 +12,7 @@ isotjs is a software developer creating privacy-friendly, local-first Android ap
 - [Rama](https://github.com/rama-io): Focused, lightweight Android apps built for speed and simplicity without bloat or tracking.
 
 ## Technical Skills
-- **Languages**: Kotlin, TypeScript, JavaScript, Java, Dart
+- **Languages**: Kotlin, TypeScript, JavaScript, Java, Dart, Go
 - **Mobile Development**: Android, Jetpack Compose, Kotlin Multiplatform (KMP), Flutter, Gradle
 - **Web & Backend**: React, Next.js, Node.js, Express, PostgreSQL, ESLint, Nginx
 - **Tools & Platforms**: Git, Linux, Android Studio

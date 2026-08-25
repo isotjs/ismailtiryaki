@@ -11,6 +11,7 @@ export const stack: StackItem[] = [
   { name: "eslint", label: "ESLint" },
   { name: "express", label: "Express", darkInvert: true },
   { name: "flutter", label: "Flutter" },
+  { name: "go", label: "Go" },
   { name: "git", label: "Git" },
   { name: "gradle", label: "Gradle" },
   { name: "java", label: "Java" },
