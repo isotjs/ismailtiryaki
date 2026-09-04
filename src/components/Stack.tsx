@@ -10,7 +10,11 @@ export default function Stack() {
         <li key={`${item.name}-${item.label}`} className="stack-marquee__item">
           <img
             className={`stack__icon${item.darkInvert ? " stack__icon--invert" : ""}`}
-            src={`https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${item.name}/${item.name}-original.svg`}
+            src={
+              item.name === "go"
+                ? "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg"
+                : `https://cdn.jsdelivr.net/gh/devicons/devicon/icons/${item.name}/${item.name}-original.svg`
+            }
             alt={item.label}
             width={48}
             height={48}
