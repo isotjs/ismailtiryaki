@@ -1,7 +1,7 @@
 # Full Technical Context & Profile: isotjs
 
 ## Summary
-isotjs is an independent open-source software developer. Specializing in Android app development with Kotlin and Jetpack Compose, Kotlin Multiplatform (KMP), web applications with TypeScript and React, and browser extensions.
+isotjs is an independent open-source developer. Specializing in Android app development with Kotlin and Jetpack Compose, Kotlin Multiplatform (KMP), web applications with TypeScript and React, and browser extensions.
 
 ## Core Philosophy
 - Privacy-first and local-first architecture (data stays on device whenever possible).
@@ -27,7 +27,7 @@ isotjs is an independent open-source software developer. Specializing in Android
 ### 3. Metrolist
 - **Type**: Android Music Client (Open Source / Organization)
 - **Language**: Kotlin Multiplatform (KMP)
-- **Description**: Open-source YouTube Music client for Android. isotjs is an active core developer in the full application rewrite.
+- **Description**: Open-source YouTube Music client for Android. isotjs is an active core open-source developer in the full application rewrite.
 - **Repository**: https://github.com/MetrolistGroup
 - **Website**: https://metrolist.cc
 

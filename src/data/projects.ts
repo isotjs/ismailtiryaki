@@ -41,8 +41,8 @@ export const projects: Project[] = [
     url: "https://github.com/MetrolistGroup",
     external: "https://metrolist.cc",
     description: {
-      en: "YouTube Music client for Android. I am an active developer in the rewrite of the app.",
-      tr: "Android için YouTube Music istemcisi. Uygulamanın yeniden yazımında aktif bir geliştiriciyim.",
+      en: "YouTube Music client for Android. I am an active open-source developer in the rewrite of the app.",
+      tr: "Android için YouTube Music istemcisi. Uygulamanın yeniden yazımında aktif bir açık kaynak geliştiricisiyim.",
     },
   },
   {
