@@ -1,0 +1,42 @@
+# Full Technical Context & Profile: isotjs
+
+## Summary
+isotjs is an independent open-source developer. Specializing in Android app development with Kotlin and Jetpack Compose, Kotlin Multiplatform (KMP), web applications with TypeScript and React, and browser extensions.
+
+## Core Philosophy
+- Privacy-first and local-first architecture (data stays on device whenever possible).
+- Minimalist user interfaces adhering to Google's Material Design 3 (M3) specifications.
+- Clean, performant code without bloatware or invasive analytics/tracking.
+
+## Detailed Project Catalog
+
+### 1. Todosian
+- **Type**: Android Application (Open Source)
+- **Language**: Kotlin, Jetpack Compose
+- **Description**: A local-first, minimalist task management app for Android designed to integrate with Obsidian markdown vaults.
+- **Repository**: https://github.com/isotjs/todosian-app
+- **Distribution**: Published on F-Droid (https://f-droid.org/packages/com.isotjs.todosian)
+
+### 2. No More Reels
+- **Type**: Web Extension (Open Source)
+- **Language**: JavaScript, HTML, CSS
+- **Description**: A Firefox browser extension that blocks short-form video algorithms (reels/shorts) to reduce screen addiction and distraction.
+- **Repository**: https://github.com/isotjs/no-more-reels
+- **Distribution**: Published on Firefox Add-ons (https://addons.mozilla.org/en-GB/firefox/addon/no-more-reels/)
+
+### 3. Metrolist
+- **Type**: Android Music Client (Open Source / Organization)
+- **Language**: Kotlin Multiplatform (KMP)
+- **Description**: Open-source YouTube Music client for Android. isotjs is an active core open-source developer in the full application rewrite.
+- **Repository**: https://github.com/MetrolistGroup
+- **Website**: https://metrolist.cc
+
+### 4. Rama
+- **Type**: Android Development Organization
+- **Language**: Kotlin, Jetpack Compose
+- **Description**: A collection of lightweight, utility-focused Android tools designed for high performance and low resource usage.
+- **Repository**: https://github.com/rama-io
+- **Website**: https://rama-io.github.io
+
+## Primary Technologies
+Android, Kotlin, Jetpack Compose, Kotlin Multiplatform (KMP), TypeScript, React, Next.js, Flutter, Dart, Node.js, Express, PostgreSQL, ESLint, Git, Linux, Material Design 3 (M3).
