@@ -46,8 +46,8 @@ export const projects: Project[] = [
     name: "Todosian",
     language: "Kotlin",
     kind: "project",
-    url: "https://github.com/isotjs/todosian-app",
-    external: "https://f-droid.org/packages/com.isotjs.todosian",
+    url: "https://github.com/todosian/",
+    external: "https://todosian.ismailtiryaki.dev/",
     description: {
       en: "A minimalist, local-first Android todo app seamlessly integrated with Obsidian.",
       tr: "Obsidian ile bütünleşen, minimal ve verileri cihazda tutan Android yapılacaklar uygulaması.",

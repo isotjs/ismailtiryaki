@@ -127,7 +127,7 @@ img {
   min-width: 56px;
   padding: 0 16px;
   border: none;
-  border-radius: var(--md-sys-shape-corner-full);
+  border-radius: 20px;
   background: var(--md-sys-color-surface-container);
   color: var(--md-sys-color-on-surface-variant);
   font-family: var(--md-sys-typescale-label-large-font);
@@ -140,7 +140,8 @@ img {
     background-color var(--md-sys-motion-duration-short)
       var(--md-sys-motion-easing-emphasized),
     color var(--md-sys-motion-duration-short)
-      var(--md-sys-motion-easing-emphasized);
+      var(--md-sys-motion-easing-emphasized),
+    border-radius var(--md-motion-spatial-fast);
 }
 
 .lang-toggle:hover {
@@ -225,10 +226,12 @@ img {
   justify-content: center;
   width: 48px;
   height: 48px;
-  border-radius: var(--md-sys-shape-corner-full);
+  border-radius: 24px;
   text-decoration: none;
-  transition: background-color var(--md-sys-motion-duration-short)
-    var(--md-sys-motion-easing-emphasized);
+  transition:
+    background-color var(--md-sys-motion-duration-short)
+      var(--md-sys-motion-easing-emphasized),
+    border-radius var(--md-motion-spatial-fast);
 }
 
 .m3-icon-button--tonal {
@@ -251,7 +254,7 @@ img {
   gap: 8px;
   min-height: 40px;
   padding: 10px 16px;
-  border-radius: var(--md-sys-shape-corner-full);
+  border-radius: 22px;
   text-decoration: none;
   font-family: var(--md-sys-typescale-label-large-font);
   font-size: var(--md-sys-typescale-label-large-size);
@@ -260,8 +263,10 @@ img {
   letter-spacing: var(--md-sys-typescale-label-large-tracking);
   text-align: center;
   white-space: normal;
-  transition: background-color var(--md-sys-motion-duration-short)
-    var(--md-sys-motion-easing-emphasized);
+  transition:
+    background-color var(--md-sys-motion-duration-short)
+      var(--md-sys-motion-easing-emphasized),
+    border-radius var(--md-motion-spatial-fast);
 }
 
 .m3-button--text {
@@ -374,7 +379,9 @@ img {
   min-height: 40px;
   padding: 0 14px 0 18px;
   border: none;
-  border-radius: var(--md-sys-shape-corner-full);
+  /* Pill radius matches half the button height so the press morph
+     interpolates smoothly instead of snapping from 9999px. */
+  border-radius: 20px;
   background: var(--md-sys-color-secondary-container);
   color: var(--md-sys-color-on-secondary-container);
   font-family: var(--md-sys-typescale-label-large-font);
@@ -396,10 +403,6 @@ img {
   );
 }
 
-.project-card__details:active {
-  border-radius: 12px;
-}
-
 .project-card__details svg {
   transition: transform var(--md-motion-spatial-fast);
 }
@@ -419,7 +422,7 @@ img {
   justify-content: center;
   width: 40px;
   height: 40px;
-  border-radius: var(--md-sys-shape-corner-full);
+  border-radius: 20px;
   color: var(--md-sys-color-on-surface-variant);
   text-decoration: none;
   transition:
@@ -431,10 +434,6 @@ img {
 .project-card__icon-link:hover {
   background: var(--md-sys-color-surface-container-highest);
   color: var(--md-sys-color-on-surface);
-}
-
-.project-card__icon-link:active {
-  border-radius: 12px;
 }
 
 .project-card__icon-link svg {
@@ -520,14 +519,16 @@ img {
   width: 40px;
   height: 40px;
   border: none;
-  border-radius: var(--md-sys-shape-corner-full);
+  border-radius: 20px;
   background: transparent;
   color: var(--md-sys-color-on-surface-variant);
   font-size: 24px;
   line-height: 1;
   cursor: pointer;
-  transition: background-color var(--md-sys-motion-duration-short)
-    var(--md-sys-motion-easing-emphasized);
+  transition:
+    background-color var(--md-sys-motion-duration-short)
+      var(--md-sys-motion-easing-emphasized),
+    border-radius var(--md-motion-spatial-fast);
 }
 
 .project-dialog__close:hover {
@@ -789,6 +790,16 @@ img {
   }
 }
 
+/* M3 Expressive press morph for pill-shaped controls. */
+.lang-toggle:active,
+.m3-icon-button:active,
+.m3-button:active,
+.project-card__details:active,
+.project-card__icon-link:active,
+.project-dialog__close:active {
+  border-radius: 12px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .stack-marquee__track {
     animation: none;
@@ -799,9 +810,13 @@ img {
   }
 
   .project-card,
+  .lang-toggle,
+  .m3-icon-button,
+  .m3-button,
   .project-card__details,
   .project-card__details svg,
-  .project-card__icon-link {
+  .project-card__icon-link,
+  .project-dialog__close {
     transition: none;
   }
 
