@@ -1,42 +1,71 @@
-# Full Technical Context & Profile: isotjs
+# Full Technical Context: İsmail Tiryaki (isotjs)
+
+## Identity
+
+- Full name: İsmail Tiryaki
+- Online username: isotjs
+- Role: Open-source software developer
+- Official website: https://www.ismailtiryaki.dev/
+- GitHub: https://github.com/isotjs
+- Email: contact@ismailtiryaki.dev
+- Languages: English and Turkish
 
 ## Summary
-isotjs is an independent open-source developer. Specializing in Android app development with Kotlin and Jetpack Compose, Kotlin Multiplatform (KMP), web applications with TypeScript and React, and browser extensions.
 
-## Core Philosophy
-- Privacy-first and local-first architecture (data stays on device whenever possible).
-- Minimalist user interfaces adhering to Google's Material Design 3 (M3) specifications.
-- Clean, performant code without bloatware or invasive analytics/tracking.
+İsmail Tiryaki is an independent open-source developer specializing in Android applications, Kotlin Multiplatform, React and TypeScript web applications, and Firefox extensions. His work prioritizes privacy, local-first data, minimal interfaces, performance, and software that is easy to understand and maintain.
 
-## Detailed Project Catalog
+## Core philosophy
 
-### 1. Todosian
-- **Type**: Android Application (Open Source)
-- **Language**: Kotlin, Jetpack Compose
-- **Description**: A local-first, minimalist task management app for Android designed to integrate with Obsidian markdown vaults.
-- **Repository**: https://github.com/isotjs/todosian-app
-- **Distribution**: Published on F-Droid (https://f-droid.org/packages/com.isotjs.todosian)
+- Keep user data on-device whenever practical.
+- Avoid invasive analytics and tracking.
+- Build focused tools instead of adding unnecessary features.
+- Use Material 3 and Compose idioms on Android.
+- Publish open-source code and provide independent distribution when applicable.
 
-### 2. No More Reels
-- **Type**: Web Extension (Open Source)
-- **Language**: JavaScript, HTML, CSS
-- **Description**: A Firefox browser extension that blocks short-form video algorithms (reels/shorts) to reduce screen addiction and distraction.
-- **Repository**: https://github.com/isotjs/no-more-reels
-- **Distribution**: Published on Firefox Add-ons (https://addons.mozilla.org/en-GB/firefox/addon/no-more-reels/)
+## Todosian
 
-### 3. Metrolist
-- **Type**: Android Music Client (Open Source / Organization)
-- **Language**: Kotlin Multiplatform (KMP)
-- **Description**: Open-source YouTube Music client for Android. isotjs is an active core open-source developer in the full application rewrite.
-- **Repository**: https://github.com/MetrolistGroup
-- **Website**: https://metrolist.cc
+- Project: https://github.com/todosian/
+- Official page: https://todosian.ismailtiryaki.dev/
+- F-Droid: https://f-droid.org/packages/com.isotjs.todosian
+- Type: Android task and Obsidian integration app
+- Technologies: Kotlin, Jetpack Compose, Material 3, WorkManager, Glance
+- Architecture: Local-first
+- Behavior: Reads and writes Markdown files in a selected Obsidian vault. The selected folder is the source of truth instead of a separate database copy.
+- Features: Obsidian Tasks syntax, categories, subtasks, due dates, recurrence, daily focus, due reminders, sorting, grouping, lazy loading, dynamic color, and persistent folder access through the Storage Access Framework.
 
-### 4. Rama
-- **Type**: Android Development Organization
-- **Language**: Kotlin, Jetpack Compose
-- **Description**: A collection of lightweight, utility-focused Android tools designed for high performance and low resource usage.
-- **Repository**: https://github.com/rama-io
-- **Website**: https://rama-io.github.io
+## No More Reels
 
-## Primary Technologies
-Android, Kotlin, Jetpack Compose, Kotlin Multiplatform (KMP), TypeScript, React, Next.js, Flutter, Dart, Node.js, Express, PostgreSQL, ESLint, Git, Linux, Material Design 3 (M3).
+- Repository: https://github.com/isotjs/no-more-reels
+- Distribution: https://addons.mozilla.org/en-GB/firefox/addon/no-more-reels/
+- Type: Firefox Manifest V3 web extension
+- Technologies: JavaScript, HTML, CSS
+- Behavior: Removes Instagram Reels and Explore sections, blocks direct visits to /reels/ and /explore/, and supports desktop and mobile layouts.
+- Features: Device-local settings, grayscale mode, hidden Threads button, debug mode, and English, German, French, Russian, and Turkish interfaces.
+
+## Metrolist
+
+- Organization: https://github.com/MetrolistGroup
+- Website: https://metrolist.cc
+- Type: Open-source YouTube Music client for Android and desktop
+- Technologies: Kotlin, Kotlin Multiplatform, Compose Multiplatform
+- İsmail's contribution: Contributed to the desktop and shared KMP rewrite for about seven months. Work included desktop UI and playback state, window restoration, tray integration, shared settings and lyrics views, memory management, gapless playback, crossfade, Wayland support, and CI.
+- Repository context: Most KMP development occurred in a private repository that was later squash-merged into the public Metrolist repository for the 14.0.0 release. Individual private-repository commits are therefore not fully visible in public history.
+
+## Rama
+
+- Organization: https://github.com/rama-io
+- Website: https://rama-io.github.io
+- Type: Android utilities and open-source organization
+- İsmail's contribution: Contributes to Mako launcher, Teyin file manager, Tavuk Discord bot, and the Rama website.
+- Mako: Double-tap lock, app groups, hidden apps, wallpaper fixes, and Turkish and German localization.
+- Teyin: Context menu, file information, hidden-folder toggle, and localization.
+- Tavuk: Discord /announce command for app announcements.
+- Rama website: Loading animation and scroll indicator.
+
+## Technical skills
+
+- Languages: Kotlin, Java, Dart, TypeScript, JavaScript, Go
+- Android: Jetpack Compose, Compose Multiplatform, Android SDK, WorkManager, Glance, Gradle
+- Web: React, Next.js, Node.js, Express
+- Infrastructure and tools: PostgreSQL, Git, Linux, Android Studio, ESLint, Nginx
+- Design: Material 3, responsive web interfaces, multilingual UI

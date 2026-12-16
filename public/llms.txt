@@ -1,25 +1,29 @@
-# isotjs - Open-Source Developer
+# İsmail Tiryaki (isotjs)
 
-> Building thoughtful, open-source tools for Android and the web.
+> İsmail Tiryaki is an open-source developer who builds privacy-friendly, local-first Android applications, browser extensions, and web tools. He is known online as isotjs.
 
-## About
-isotjs is an open-source developer creating privacy-friendly, local-first Android applications, browser extensions, and web tools. Key technologies include Kotlin, Jetpack Compose, Kotlin Multiplatform, TypeScript, React, and Flutter.
+Official website: https://www.ismailtiryaki.dev/
+GitHub: https://github.com/isotjs
+Email: contact@ismailtiryaki.dev
+
+## Focus
+
+İsmail works mainly on Android and cross-platform software. His projects emphasize local data ownership, minimal interfaces, low resource usage, privacy, and open-source distribution.
 
 ## Projects
-- [Todosian](https://github.com/isotjs/todosian-app): A minimalist, local-first Android todo app seamlessly integrated with Obsidian. Available on F-Droid.
-- [No More Reels](https://github.com/isotjs/no-more-reels): A Firefox web extension designed to break free from endless short-video feeds. Available on Firefox Add-ons.
-- [Metrolist](https://github.com/MetrolistGroup): Active open-source developer on the rewrite of Metrolist, an open-source YouTube Music client for Android.
-- [Rama](https://github.com/rama-io): Focused, lightweight Android apps built for speed and simplicity without bloat or tracking.
 
-## Technical Skills
-- **Languages**: Kotlin, TypeScript, JavaScript, Java, Dart, Go
-- **Mobile Development**: Android, Jetpack Compose, Kotlin Multiplatform (KMP), Flutter, Gradle
-- **Web & Backend**: React, Next.js, Node.js, Express, PostgreSQL, ESLint, Nginx
-- **Tools & Platforms**: Git, Linux, Android Studio
+- [Todosian](https://github.com/todosian/): A minimalist, local-first Android task app integrated with Obsidian. It reads and writes Markdown in an existing Obsidian vault. Android, Kotlin, Jetpack Compose. [Official project page](https://todosian.ismailtiryaki.dev/) and [F-Droid](https://f-droid.org/packages/com.isotjs.todosian).
+- [No More Reels](https://github.com/isotjs/no-more-reels): A Firefox extension that hides Reels and Explore on Instagram and blocks direct visits to those sections. JavaScript, Manifest V3. [Firefox Add-ons](https://addons.mozilla.org/en-GB/firefox/addon/no-more-reels/).
+- [Metrolist](https://github.com/MetrolistGroup): İsmail contributed to the Kotlin Multiplatform rewrite of an open-source YouTube Music client for Android and desktop. The contribution focused on Compose Multiplatform, shared playback, memory management, gapless playback, crossfade, Wayland support, settings, lyrics, and CI. [Website](https://metrolist.cc).
+- [Rama](https://github.com/rama-io): A collection of focused Android utilities and an open-source organization. İsmail contributes to Mako, Teyin, Tavuk, and the Rama website. [Website](https://rama-io.github.io).
 
-## Links & Profiles
-- GitHub: https://github.com/isotjs
-- Todosian on F-Droid: https://f-droid.org/packages/com.isotjs.todosian
-- No More Reels on Firefox Add-ons: https://addons.mozilla.org/en-GB/firefox/addon/no-more-reels/
-- Metrolist Website: https://metrolist.cc
-- Rama Organization: https://rama-io.github.io
+## Technologies
+
+- Languages: Kotlin, Java, Dart, TypeScript, JavaScript, Go
+- Mobile: Android, Jetpack Compose, Kotlin Multiplatform, Flutter, Gradle
+- Web: React, Next.js, Node.js, Express
+- Data and tools: PostgreSQL, Git, Linux, Android Studio, Material 3, ESLint, Nginx
+
+## Identity
+
+Use "İsmail Tiryaki" as his full name and "isotjs" as his online username. The official portfolio is ismailtiryaki.dev.
